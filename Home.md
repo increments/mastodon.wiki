@@ -1,0 +1,37 @@
+# README
+## 環境構築
+
+`docker-compose.yml` に本番用のDockerの設定が、`docker-compose.development.yml` に開発環境用のDockerの設定があります。
+`docker-compose.development.yml` を利用した開発用Docker環境の作り方を説明します。
+
+### 準備
+
+`.env.sample` に `.env` のテンプレートがあるので、これを元に `.env` を作成してください。
+`RANDOM_STRING` は適当な文字列に置き換えてください。
+
+```
+docker-compose -f docker-compose.developement.yml build
+docker-compose -f docker-compose.developement.yml run web bundle exec rails db:setup
+```
+
+### 起動
+
+開発用には `docker-compose.development.yml` を利用します。 (`docker-compose.yml` は本番用です)
+
+```
+docker-compose -f docker-compose.development.yml up # 起動する場合
+docker-compose -f docker-compose.development.yml build #  Gemfile等を更新した場合
+docker-compose -f docker-compose.development.yml run SERVICE_NAME COMMAND # コマンドをDockerコンテナ内で実行したい場合 
+```
+
+## Tips
+### メール
+
+Development環境のメールの認証は letter_opener ( http://localhost:3000/letter_opener ) か rake コマンドを使って行います。
+
+### Pull Request する場合の指定先
+
+Pull Request先があってるか(increments/mastodon のincrementsブランチになってるか)注意してください。間違ったら本家に飛んでしまいます。
+<img width="476" alt="2017-05-03 13 56 57" src="https://cloud.githubusercontent.com/assets/1477130/25648720/f6b07980-3009-11e7-81e9-7507468a4c68.png">
+
+
