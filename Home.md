@@ -14,6 +14,8 @@ docker-compose -f docker-compose.developement.yml build
 docker-compose -f docker-compose.developement.yml run web bundle exec rails db:setup
 ```
 
+(`COMPOSE_FILE=docker-compose.development.yml` しておくと毎回指定せずに済むので direnv 等で設定するのをおすすめします)
+
 ### 起動
 
 開発用には `docker-compose.development.yml` を利用します。 (`docker-compose.yml` は本番用です)
