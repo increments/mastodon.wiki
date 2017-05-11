@@ -26,6 +26,10 @@ docker-compose -f docker-compose.development.yml build #  Gemfile等を更新し
 docker-compose -f docker-compose.development.yml run SERVICE_NAME COMMAND # コマンドをDockerコンテナ内で実行したい場合 
 ```
 
+### ブラウザで開く
+
+http://localhost:3000 で開くことが出来ます。
+
 ## Tips
 ### メール
 
