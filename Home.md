@@ -10,8 +10,8 @@
 `RANDOM_STRING` は `ruby -r securerandom -e "puts SecureRandom.hex(64)"` でランダムに生成した文字列に置き換えてください。
 
 ```
-docker-compose -f docker-compose.developement.yml build
-docker-compose -f docker-compose.developement.yml run web bundle exec rails db:setup
+docker-compose -f docker-compose.development.yml build
+docker-compose -f docker-compose.development.yml run web bundle exec rails db:setup
 ```
 
 (`COMPOSE_FILE=docker-compose.development.yml` しておくと毎回指定せずに済むので direnv 等で設定するのをおすすめします)
