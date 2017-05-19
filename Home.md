@@ -7,7 +7,7 @@
 ### 準備
 
 `.env.sample` に `.env` のテンプレートがあるので、これを元に `.env` を作成してください。
-`RANDOM_STRING` は適当な文字列に置き換えてください。
+`RANDOM_STRING` は `ruby -r securerandom -e "puts SecureRandom.hex(64)"` でランダムに生成した文字列に置き換えてください。
 
 ```
 docker-compose -f docker-compose.developement.yml build
