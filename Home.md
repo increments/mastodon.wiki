@@ -1,5 +1,9 @@
 # README
+
 ## 環境構築
+
+ここでは独自の Docker ベースの開発環境構築方法について解説しています。
+他の方法もあるので、可能なら本家のドキュメント (https://github.com/tootsuite/documentation) にも目を通してみてください :pray: 
 
 `docker-compose.yml` に本番用のDockerの設定が、`docker-compose.development.yml` に開発環境用のDockerの設定があります。
 `docker-compose.development.yml` を利用した開発用Docker環境の作り方を説明します。
